@@ -10,6 +10,8 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup|
+![PARQUEADERO](https://user-images.githubusercontent.com/99418889/160665015-08778abd-3449-4978-a7fb-a2e06e123fee.png)
+
 
 ## Flujo
 
