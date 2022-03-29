@@ -9,7 +9,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup|![PARQUEADERO](https://user-images.githubusercontent.com/99418889/160665015-08778abd-3449-4978-a7fb-a2e06e123fee.png)
+| Mockup|![PARQUEADERO (2)](https://user-images.githubusercontent.com/99418889/160665296-0b880c1e-82d3-435c-8db9-9e8404f91f41.png)
 
 
 ## Flujo
