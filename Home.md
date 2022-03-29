@@ -1,9 +1,2 @@
-### Proyecto El Parqueadero
-Esta aplicación se construye en tercer semestre para tomar registro de un parqueadero de motos
-
-La aplicación es versión Stand-alone que registra hora de entrada y salida del parqueadero de motos. 
-
-| Requerimientos | Versión |
-|------|-----|
-| JDK |1.8 o superior|
-
+# ElParqueadero
+Aplicación para registrar entrada y salida de motos por medio de unos datos de ingreso, los cuales son, placa, fecha y hora de ingreso, claramente también teniendo en cuenta la identificación de la persona a la hora de salida, este parqueadero contara máximo con 30 espacios para moto.
