@@ -1,11 +1,11 @@
 | Campo| Información|
 | -----| ---- |
-| Autor | Legarda - 28/03/22 |
 | Nombre | Crear registro  |
 | Descripción | Crear un registro de ingreso para moto en caso de entrada y salida lo cual requiere de placa, identificación del conductor, fecha y hora |
 | Datos entrada| identificación, hora entrada, fecha y placa |
 | Datos salida|  hora de salida  |
 | Actor | usuario |
+| Autor | Legarda - 28/03/22 |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
