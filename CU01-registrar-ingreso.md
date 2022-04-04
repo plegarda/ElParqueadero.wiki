@@ -18,9 +18,7 @@
 | 1. Registrar los datos ingreso |  |
 | 2. Hacer clic sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
 | | 4. Validar que la placa sea de tres números y tres letras |
-| | 5. Validar que la identificación del conductor coincida con la placa a la hora de salida |
-| | 6. Validar el tipo de fecha |
-| | 7. Generar el mensaje de ingreso de la moto . |
+| | 5. Generar el mensaje de ingreso de la moto . |
 
 ## Excepciones
 
