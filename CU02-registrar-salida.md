@@ -4,7 +4,7 @@
 | Nombre | Registrar salida |
 | Descripción | Registro de salida utilizando la placa y la identificación para dar salida a la moto, en este se toma en cuenta la salida del vehiculo y nuevamente suma el espacio que ocupaba la misma el la capacidad disponible del parqueadero de motos. |
 | Datos entrada| identificación y placa |
-| Datos salida|  N/A |
+| Datos salida| "Salida exitosa" |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
