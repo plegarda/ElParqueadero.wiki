@@ -6,3 +6,5 @@ Aplicación para registrar entrada y salida de motos por medio de unos datos de 
 |------|-----|
 | JDK |1.8 o superior|
 
+![ucentral-logo](https://user-images.githubusercontent.com/99418889/161587556-2ca2116b-e367-4efd-862b-e234ccb87652.png)
+
