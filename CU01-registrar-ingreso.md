@@ -1,7 +1,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Legarda - 28/03/22 |
-| Nombre | Crear registro  |
+| Nombre | Generar registro ingreso  |
 | Descripción | Crear un registro de ingreso para moto en caso de entrada y salida lo cual requiere de placa, identificación del conductor, fecha y hora |
 | Datos entrada| identificación, hora entrada, fecha y placa |
 | Datos salida|  N/A |
@@ -16,8 +16,8 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos ingreso |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la placa sea de tres numeros y tres letras |
+| 2. Hacer clic sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| | 4. Validar que la placa sea de tres números y tres letras |
 | | 5. Validar que la identificación del conductor coincida con la placa a la hora de salida |
 | | 6. Validar el tipo de fecha |
 | | 7. Generar el mensaje de ingreso de la moto . |
