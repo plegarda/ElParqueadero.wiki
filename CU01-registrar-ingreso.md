@@ -4,7 +4,7 @@
 | Nombre | Generar registro ingreso  |
 | Descripción | Crear un registro de ingreso para moto lo cual requiere de placa, identificación del conductor, fecha y hora esto para guardar en el sistema los datos específicos de entrada de la moto lo cual también generara menor cupo en los espacios restantes del parqueadero. |
 | Datos entrada| identificación, hora entrada, fecha y placa |
-| Datos salida|  N/A |
+| Datos salida|  "Ingreso exitoso" |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
