@@ -9,5 +9,7 @@ Aplicación para registrar entrada y salida de motos por medio de unos datos de 
 | JCalendar|-----------|
 | GestorArchivos|-----2-----|
 
+Autor: Andrés Felipe Legarda Acero
+
 ![LogoFooterUCentral](https://user-images.githubusercontent.com/99418889/161588247-cc805fca-a92d-4396-b192-c3f05cb9f036.png)
 
