@@ -2,7 +2,7 @@
 | -----| ---- |
 | Autor | Legarda - 28/03/22 |
 | Nombre | Registrar salida |
-| Descripción | Registro de salida utilizando la placa y la identificación para dar salida a la moto, en este se toma en cuenta la salida del vehículo y nuevamente suma el espacio que ocupaba la misma el la capacidad disponible del parqueadero de motos y da un costo de salida por el tiempo que duro en el parqueadero |
+| Descripción | Registro de salida utilizando la placa y la identificación para dar salida a la moto, en este se toma en cuenta la salida del vehículo y nuevamente suma el espacio que ocupaba la misma el la capacidad disponible del parqueadero de motos y da un costo de salida por el tiempo que duro en el parqueadero de 75$ el minuto|
 | Datos entrada| identificación y placa |
 | Datos salida| "Salida exitosa" |
 | Actor | usuario |
