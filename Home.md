@@ -4,10 +4,10 @@ Aplicación para registrar entrada y salida de motos por medio de unos datos de 
 
 | Requerimientos | Versión |
 |------|-----|
-| JDK ||
-| JUnit4||
-| JCalendar| |
-| GestorArchivos||
+| JDK | 1.8 o superior |
+| JUnit4|-----------|
+| JCalendar|----------- |
+| GestorArchivos|--------|
 
 ![LogoFooterUCentral](https://user-images.githubusercontent.com/99418889/161588247-cc805fca-a92d-4396-b192-c3f05cb9f036.png)
 
