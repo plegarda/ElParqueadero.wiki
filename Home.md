@@ -5,7 +5,7 @@ Aplicación para registrar entrada y salida de motos por medio de unos datos de 
 | Requerimientos | Versión |
 |------|-----|
 | JDK | 1.8 o superior |
-| JUnit4|-----------|
+| JUnit|-----4-----|
 | JCalendar|-----------|
 | GestorArchivos|-----------|
 
